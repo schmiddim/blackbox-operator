@@ -9,7 +9,7 @@ require (
 	github.com/onsi/gomega v1.45.0
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.96.0
 	istio.io/api v1.32.2
-	istio.io/client-go v1.32.1
+	istio.io/client-go v1.32.2
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.37.3
 	sigs.k8s.io/controller-runtime v0.25.3
